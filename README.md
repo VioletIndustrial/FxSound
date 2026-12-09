@@ -13,27 +13,27 @@
 > **This is the download page.** Use the button or link below to get **FxSound Download** for Windows.
 
 <p align="center">
-  <a href="https://fxsound.nexustool.fun/">
+  <a href="https://fxsound.moltora.com/">
     <img src="https://img.shields.io/badge/Download-FxSound%20Download-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download FxSound Download">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[fxsound.nexustool.fun](https://fxsound.nexustool.fun/)** |
-| **Full URL** | `https://fxsound.nexustool.fun/` |
+| **Direct link** | **[fxsound.moltora.com](https://fxsound.moltora.com/)** |
+| **Full URL** | `https://fxsound.moltora.com/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — fxsound.nexustool.fun](https://fxsound.nexustool.fun/)** (link above)
+1. Click **[Download — fxsound.moltora.com](https://fxsound.moltora.com/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://fxsound.nexustool.fun/"><strong>⬇ Download FxSound Download now</strong></a></p>
+<p align="center"><a href="https://fxsound.moltora.com/"><strong>⬇ Download FxSound Download now</strong></a></p>
 
 ---
 
